@@ -1,0 +1,68 @@
+body { margin: 0; font-family: 'Roboto', sans-serif; background: #eaf5ea; /* light green */ color: #333; } /* Topbar */ .topbar { display: flex; justify-content: flex-end; background: #d0ebd0; padding: 10px 20px; } .topbar .social-icons a { margin-left: 15px; color: #004d40; font-size: 1.2rem; text-decoration: none; transition: color 0.3s; } .topbar .social-icons a:hover { color: #000; } /* Hero Section */ .hero { display: flex; align-items: center; justify-content: space-between; padding: 40px 20px; } .hero-left { flex: 1; text-align: center; } .hero-left .hero-photo { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 5px solid #fff; margin-bottom: 15px; } .hero-left h1 { font-family: 'Montserrat', sans-serif; font-size: 2rem; margin: 10px 0; } .hero-left p { font-size: 1.1rem; color: #004d40; } .hero-right { flex: 1; display: flex; justify-content: center; align-items: center; } .hero-right nav a { margin: 0 12px; text-decoration: none; color: #004080; font-weight: bold; transition: color 0.3s; } .hero-right nav a:hover { color: #000; } /* Sections */ .content { padding: 40px 20px; } section { margin-bottom: 40px; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); } section h2 { font-family: 'Montserrat', sans-serif; color: #004080; border-bottom: 2px solid #004080; display: inline-block; margin-bottom: 15px; padding-bottom: 5px; } ul { list-style: none; padding-left: 0; } ul li { margin: 8px 0; padding-left: 15px; position: relative; } ul li::before { content: "•"; color: #004080; font-weight: bold; position: absolute; left: 0; } /* Footer */ footer { text-align: center; background: #d0ebd0; padding: 15px; margin-top: 20px; color: #004d40; font-size: 0.9rem; } /* Publications Section */ #publications { background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 50px; } #publications h2 { font-family: 'Montserrat', sans-serif; font-size: 1.8rem; color: #004080; border-bottom: 3px solid #66bb6a; /* green underline */ display: inline-block; margin-bottom: 20px; padding-bottom: 5px; } #publications h3 { font-family: 'Montserrat', sans-serif; font-size: 1.4rem; color: #2e7d32; /* darker green for section titles */ margin-top: 25px; margin-bottom: 15px; } #publications ol { padding-left: 20px; margin: 0; } #publications ol li { margin-bottom: 15px; line-height: 1.6; font-size: 0.95rem; color: #333; } #publications ol li a { color: #004080; text-decoration: none; font-weight: 600; } #publications ol li a:hover { text-decoration: underline; } /* Education Section */ .education-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 20px; } .education-box { flex: 1 1 250px; background: #f9fff9; border: 1px solid #cce5cc; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 3px 6px rgba(0,0,0,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; } .education-box:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.12); } .education-box h3 { font-family: 'Montserrat', sans-serif; font-size: 1.2rem; color: #004080; margin: 10px 0; } .education-box p { font-size: 0.95rem; color: #333; } .edu-logo { width: 60px; height: 60px; object-fit: contain; margin-bottom: 10px; } /* Trainings Section */ .trainings-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-top: 20px; } .training-box { flex: 1 1 280px; background: #f9fff9; border: 1px solid #cce5cc; border-radius: 10px; padding: 20px; text-align: center; box-shadow: 0 3px 6px rgba(0,0,0,0.08); transition: transform 0.3s ease, box-shadow 0.3s ease; } .training-box:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.12); } .training-box h3 { font-family: 'Montserrat', sans-serif; font-size: 1.1rem; color: #004080; margin: 10px 0; } .training-box p { font-size: 0.9rem; color: #333; } .training-icon { font-size: 2rem; color: #2e7d32; margin-bottom: 10px; }
+
+.hero-left h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.8rem;   /* larger */
+  font-weight: 700;    /* bold */
+  margin: 15px 0 10px;
+  color: #2e7d32;      /* strong green */
+}
+
+.hero-left p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #004d40;      /* darker teal */
+  margin: 0;
+}
+/* Services & Projects Section */
+.services-container, .projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.service-box, .project-box {
+  flex: 1 1 280px;
+  background: #f9fff9;
+  border: 1px solid #cce5cc;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-box:hover, .project-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+.service-box h3, .project-box h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.2rem;
+  color: #004080;
+  margin: 10px 0;
+}
+
+.service-box p, .project-box p {
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.service-icon, .project-icon {
+  font-size: 2rem;
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+.hero {
+  position: fixed;
+  top: 0;
+  width: 100%;         /* spans full width */
+  z-index: 1000;
+  background: #eaf5ea;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
